@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="lab2-session-states" name="Состояния · Активная сессия">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1080" pageHeight="540" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="fillColor=#16736C;strokeColor=none;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1080" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Состояния · Активная сессия" style="text;align=left;fontSize=28;fontStyle=1;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="32" y="23" width="1016" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Жизненный цикл SSH-сессии  /  FR-1, FR-7  /  US-1, US-7" style="text;align=left;fontSize=14;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="32" y="64" width="1016" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="69" y="234" as="sourcePoint" />
+            <mxPoint x="125" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="101" value="Вход успешен" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="329" y="234" as="sourcePoint" />
+            <mxPoint x="433" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="102" value="Закрытие" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="637" y="234" as="sourcePoint" />
+            <mxPoint x="741" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="103" value="" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="945" y="234" as="sourcePoint" />
+            <mxPoint x="1006" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="104" value="Ошибка" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="227" y="264" as="sourcePoint" />
+            <mxPoint x="433" y="393" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="227" y="393" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="105" value="Закрытие панели" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="637" y="393" as="sourcePoint" />
+            <mxPoint x="843" y="264" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="843" y="393" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="" style="ellipse;fillColor=#16736C;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="45" y="222" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Подключение" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="125" y="204" width="204" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Сессия открыта" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="433" y="204" width="204" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Сессия завершена" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="741" y="204" width="204" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="Ошибка подключения" style="rounded=1;fillColor=#FFF0EC;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="433" y="361" width="204" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="ellipse;fillColor=#16736C;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="1006" y="222" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="FR-7 после доработки · смена ключа ведёт в состояние ошибки до открытия сессии" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="109" y="460" width="862" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
