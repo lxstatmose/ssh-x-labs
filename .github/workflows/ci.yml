@@ -1,44 +1,32 @@
 name: CI
-
 on:
   push:
     branches: [main]
   pull_request:
-  # Manual re-runs. Releases are not tied to CI: the Release workflow runs
-  # when a version tag is pushed (see .github/workflows/release.yml).
+    branches: [main]
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
-
+permissions:
+  contents: read
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
-
 jobs:
   verify:
-    name: typecheck / lint / build (node ${{ matrix.node }})
     runs-on: macos-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        node: [20, 22]
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: ${{ matrix.node }}
+          node-version-file: .nvmrc
           cache: npm
-
-      # postinstall also fixes node-pty's spawn-helper permissions.
       - name: Install dependencies
         run: npm ci
-
+      - name: Test SFTP directory listing
+        run: npm test
       - name: Typecheck
         run: npm run typecheck
-
       - name: Lint
         run: npm run lint
-
       - name: Build renderer
         run: npm run build
