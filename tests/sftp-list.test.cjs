@@ -43,7 +43,7 @@ test('US-5 / FR-5: empty remote directory returns an empty list', async () => {
     host: '192.0.2.15', port: 22, username: 'labuser', password: 'test-only'
   }, () => {}, () => {}, () => {});
   const result = await manager.sftpList('lab-panel-1', '/home/labuser/empty');
-  assert.equal(result.length, 1);
+  assert.equal(result.length, 0);
   assert.deepEqual(calls, ['/home/labuser/empty']);
 });
 
