@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="lab2-context" name="Контекст SSH-X">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1000" pageHeight="545" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="fillColor=#16736C;strokeColor=none;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Контекст SSH-X" style="text;align=left;fontSize=28;fontStyle=1;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="32" y="23" width="936" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Граница приложения и внешние участники  /  FR-1–FR-7, NFR-1" style="text;align=left;fontSize=14;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="32" y="64" width="936" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Граница SSH-X для macOS" style="fillColor=none;dashed=1;verticalAlign=top;spacingTop=5;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="290" y="175" width="420" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="Действия и результаты" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="158" as="sourcePoint" />
+            <mxPoint x="500" y="238" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="101" value="SSH / SFTP" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="352" y="257" as="sourcePoint" />
+            <mxPoint x="245" y="257" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="102" value="Ввод и вывод" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="257" as="sourcePoint" />
+            <mxPoint x="755" y="257" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="103" value="FTP / Telnet" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="318" as="sourcePoint" />
+            <mxPoint x="190" y="433" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="400" y="401" />
+              <mxPoint x="190" y="401" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="104" value="Профили и файлы" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="318" as="sourcePoint" />
+            <mxPoint x="815" y="433" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="600" y="401" />
+              <mxPoint x="815" y="401" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" value="SSH-X&#10;Терминал, профили и файловый менеджер" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="352" y="238" width="296" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Пользователь SSH-X" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="350" y="107" width="300" height="51" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="SSH / SFTP-сервер" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="25" y="228" width="220" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="Локальная оболочка macOS" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="755" y="228" width="220" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="FTP / FTPS- и Telnet-серверы" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="60" y="433" width="260" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Локальная файловая система" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="680" y="433" width="270" height="58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

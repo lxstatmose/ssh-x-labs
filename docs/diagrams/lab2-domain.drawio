@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="lab2-domain" name="Модель данных · Основные сущности">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1180" pageHeight="575" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="fillColor=#16736C;strokeColor=none;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1180" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Модель данных · Основные сущности" style="text;align=left;fontSize=28;fontStyle=1;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="32" y="23" width="1116" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Логические связи предметной области  /  FR-1–FR-6, NFR-3" style="text;align=left;fontSize=14;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="32" y="64" width="1116" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="100" value="" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="362" y="183" as="sourcePoint" />
+            <mxPoint x="430" y="183" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="101" value="" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="818" y="183" as="sourcePoint" />
+            <mxPoint x="750" y="183" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="102" value="1 к 0..* · передачи" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="241" as="sourcePoint" />
+            <mxPoint x="590" y="396" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="103" value="" style="endArrow=open;endFill=0;strokeColor=#49637E;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="750" y="451" as="sourcePoint" />
+            <mxPoint x="818" y="451" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="Профиль подключения&#10;Имя, протокол, адрес, порт&#10;Пользователь, способ входа" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="42" y="131" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Активная сессия&#10;Идентификатор, протокол, состояние" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="430" y="131" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Рабочая вкладка&#10;Идентификатор, заголовок, панели" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="818" y="131" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Задание передачи&#10;Направление, путь, прогресс" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="430" y="396" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="Удалённый файловый объект&#10;Имя, путь, тип, размер" style="rounded=1;fillColor=#E8F6F3;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="818" y="396" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Профиль 0..1 ↔ 0..* сессий&#10;Сессия может открываться без профиля" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="42" y="269" width="318" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Вкладка 1 ↔ 0..* сессий&#10;Каждая сессия занимает панель вкладки" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="818" y="269" width="320" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Задание → 1 удалённый файл" style="rounded=1;fillColor=#F1F4F8;strokeColor=#567187;fontSize=15;whiteSpace=wrap;html=0;fontColor=#172B45;" vertex="1" parent="1">
+          <mxGeometry x="818" y="514" width="320" height="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
