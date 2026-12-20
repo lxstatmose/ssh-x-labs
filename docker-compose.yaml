@@ -1,0 +1,27 @@
+services:
+  app:
+    build:
+      context: .
+      target: application
+    ports:
+      - "127.0.0.1:6080:6080"
+    shm_size: 256m
+    depends_on:
+      demo-ssh:
+        condition: service_healthy
+    init: true
+  tests:
+    build:
+      context: .
+      target: application
+    profiles: [test]
+    command: ["npm", "test"]
+  demo-ssh:
+    build:
+      context: .
+      target: demo-ssh
+    healthcheck:
+      test: ["CMD-SHELL", "ssh-keyscan -T 2 127.0.0.1 >/dev/null 2>&1"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
