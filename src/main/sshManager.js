@@ -1,4 +1,4 @@
-const { Client } = require('ssh2');
+const { Client, utils } = require('ssh2');
 const fs = require('fs');
 const path = require('path');
 const { app } = require('electron');
@@ -194,25 +194,21 @@ function connectSSH(tabId, config, onData, onClose, onError, onShellUnavailable)
 
   // Host key verification (Trust On First Use)
   const hostPort = parseInt(config.port) || 22;
-  conn.on('hostkey', (key, verify) => {
-    const result = verifyHostKey(config.host, hostPort, key);
-
-    if (result === 'ok') {
-      verify(true);
-    } else if (result === 'unknown') {
-      // First time connecting to this host - trust it (TOFU)
-      trustHostKey(config.host, hostPort, key);
-      verify(true);
-    } else {
-      // Key changed - this is a potential MITM attack.
-      // Must call verify(false) so ssh2 stops awaiting the callback and
-      // tears down the connection instead of hanging until timeout.
-      verify(false);
-      onError(tabId, `WARNING: Host key for ${config.host} has changed! This could indicate a man-in-the-middle attack. Connection refused. Remove the old key from ${KNOWN_HOSTS_PATH} to reconnect.`);
-      fireClose('Host key verification failed');
-      disconnectSSH(tabId);
+  connConfig.hostVerifier = (rawKey) => {
+    const key = utils.parseKey(rawKey);
+    if (key instanceof Error) {
+      onError(tabId, `Failed to parse SSH host key: ${key.message}`);
+      return false;
     }
-  });
+    const result = verifyHostKey(config.host, hostPort, key);
+    if (result === 'ok') return true;
+    if (result === 'unknown') {
+      trustHostKey(config.host, hostPort, key);
+      return true;
+    }
+    onError(tabId, `WARNING: Host key for ${config.host} has changed! Connection refused.`);
+    return false;
+  };
 
   conn.on('ready', () => {
     // Start terminal shell
